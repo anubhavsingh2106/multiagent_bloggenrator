@@ -299,3 +299,4 @@ Generated runtime artifacts are intentionally ignored:
 - compiled localization executable
 
 This keeps the repository focused on source code.
+# multiagent_bloggenrator
